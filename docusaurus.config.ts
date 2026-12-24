@@ -78,6 +78,9 @@ const config: Config = {
       redirects: [{
         from: "/maps/earth",
         to: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+      }, {
+        from: "/maps/europe/denmark",
+        to: "/maps/europe/nordics"
       }] satisfies RedirectOption[]
     }]
   ],
